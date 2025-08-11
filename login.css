@@ -1,0 +1,39 @@
+body{
+    height:100vh;
+    width:100%;
+    background:url("https://t4.ftcdn.net/jpg/09/22/35/97/360_F_922359706_O6y84kGJcLvxisAI17NcUrto0Rainj1G.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+
+}
+.container{
+    height:500px;
+    width: 500px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25% 25% 25% 25%;
+    margin-left: 500px;
+    margin-top: 140px;
+
+}
+.ipt{
+    height:30px;
+    width: 200px;
+    margin-top: 15px;
+    border: 2px solid black;
+    border-color: transparent transparent black transparent;
+}
+
+.btn{
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#btn1{
+    height: 30px;
+    width: 100px;
+    background: lightseagreen;
+    border: 2px solid white;
+    border-radius: 50px;
+}
